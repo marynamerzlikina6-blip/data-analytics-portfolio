@@ -17,7 +17,7 @@
 
 Інтерактивний звіт для аналізу успішності учнів, порівняння результатів за предметами, класами та періодами.
 
-[Переглянути проєкт](https://drive.google.com/file/d/1pm1oIWCClasypgZbUn_pGTWnmrDhe-zp/view?usp=drive_link)
+[Переглянути проєкт](https://drive.google.com/file/d/1pm1oIWCClasypgZbUn_pGTWnmrDhe-zp/view?usp=drive_link&utm_source=chatgpt.com)
 
 ### 2. Когортний аналіз утримання користувачів (Cohort Analysis & Retention Rate)
 
