@@ -16,10 +16,7 @@
 **Інструменти:** Power BI, DAX
 
 Інтерактивний звіт для аналізу успішності учнів, порівняння результатів за предметами, класами та періодами.
-
-[📊 Переглянути дашборди (PDF)](https://drive.google.com/file/d/1pm1oIWCClasypgZbUn_pGTWnmrDhe-zp/view?usp=drive_link)
-
-[⬇️ Завантажити Power BI проєкт (.pbix)](https://drive.google.com/file/d/143B4JgmUEyVgwn0aJNJArXYfz1sn-9EZ/view?usp=sharing)
+[📁 Переглянути портфоліо проєкту Student Performance Analysis](https://drive.google.com/drive/folders/1EXO-wsUyq0-vpsNM37CoLJewif7Tomd?usp=drive_link)
 ### 2. Когортний аналіз утримання користувачів (Cohort Analysis & Retention Rate)
 
 **Інструменти:** SQL, Google Sheets
