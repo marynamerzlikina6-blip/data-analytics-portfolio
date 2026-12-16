@@ -17,7 +17,7 @@
 
 Інтерактивний звіт для аналізу успішності учнів, порівняння результатів за предметами, класами та періодами.
 
-[Переглянути проєкт]([📊 Завантажити Power BI звіт (.pbix)](https://drive.google.com/file/d/1pm1oIWCClasypgZbUn_pGTWnmrDhe-zp/view?usp=drive_link))
+[📊 Завантажити Power BI звіт (.pbix)](https://drive.google.com/file/d/1pm1oIWCClasypgZbUn_pGTWnmrDhe-zp/view?usp=drive_link)
 
 ### 2. Когортний аналіз утримання користувачів (Cohort Analysis & Retention Rate)
 
